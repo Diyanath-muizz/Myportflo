@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIYANATH K — Web Designer | CLIfolio</title>
+  <meta name="description" content="DIYANATH K's terminal-style portfolio — Web Designer crafting pixel-perfect digital experiences." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,300;0,400;0,500;0,700;1,400&family=Fira+Code:wght@300;400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Scanline overlay -->
+  <div class="scanlines" aria-hidden="true"></div>
+  <!-- Cursor follower -->
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav id="navbar" class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <span class="nav-prompt">
+        <span class="prompt-dollar">$</span>
+        <span class="nav-logo">diyanath.dev</span>
+      </span>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link" data-cmd="--about">About</a></li>
+        <li><a href="#projects" class="nav-link" data-cmd="--projects">Projects</a></li>
+        <li><a href="#experience" class="nav-link" data-cmd="--experience">Experience</a></li>
+        <li><a href="#blog" class="nav-link" data-cmd="--blog">Blog</a></li>
+        <li><a href="#contact" class="nav-link" data-cmd="--contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="hero" class="section hero-section">
+    <div class="container">
+      <div class="hero-prompt-bar">
+        <span class="prompt-user">diyanath@portfolio</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span>
+        <span class="prompt-cmd" id="heroCmd"></span><span class="blink-cursor" id="heroCursor">▊</span>
+      </div>
+
+      <pre class="ascii-art" aria-label="ASCII art logo" id="asciiArt"></pre>
+
+      <div class="hero-text">
+        <h1 class="hero-name">
+          <span class="line-prefix">&gt;&gt;&gt;</span> DIYANATH K
+        </h1>
+        <p class="hero-role">
+          <span class="tag-bracket">[</span>Web Designer<span class="tag-bracket">]</span>
+          <span class="tag-sep"> · </span>
+          <span class="tag-bracket">[</span>UI Craftsman<span class="tag-bracket">]</span>
+          <span class="tag-sep"> · </span>
+          <span class="tag-bracket">[</span>Digital Creator<span class="tag-bracket">]</span>
+        </p>
+        <p class="hero-sub" id="heroSub"></p>
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary" id="viewWorkBtn">./view-work</a>
+          <a href="#contact" class="btn btn-ghost">./contact-me</a>
+        </div>
+      </div>
+
+      <div class="hero-stats-bar">
+        <div class="stat-item"><span class="stat-label">STATUS</span><span class="stat-val status-green">● AVAILABLE</span></div>
+        <div class="stat-item"><span class="stat-label">LOCATION</span><span class="stat-val">India/Remote</span></div>
+        <div class="stat-item"><span class="stat-label">STACK</span><span class="stat-val">Design + Code</span></div>
+        <div class="stat-item"><span class="stat-label">BUILD</span><span class="stat-val">v2.6.0</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="section about-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="prompt-line"><span class="prompt-user">diyanath@portfolio</span><span class="prompt-sep">:</span><span class="prompt-path">~/about</span><span class="prompt-dollar">$</span> <span class="cmd-text">cat bio.md</span></span>
+      </div>
+
+      <div class="terminal-window">
+        <div class="terminal-bar">
+          <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+          <span class="terminal-title">~/about/bio.md</span>
+        </div>
+        <div class="terminal-body">
+          <div class="output-block" id="aboutOutput">
+            <p class="out-line"><span class="key-green"># DIYANATH K — Web Designer</span></p>
+            <p class="out-line blank"></p>
+            <p class="out-line">Hey! I'm <span class="hl-cyan">Diyanath K</span>, a passionate Web Designer driven by the art of creating visually stunning, user-centric digital experiences. My journey began with a simple curiosity about how websites are built—and evolved into a passion for crafting interfaces that feel as good as they look.</p>
+            <p class="out-line blank"></p>
+            <p class="out-line">I blend <span class="hl-yellow">design thinking</span> with <span class="hl-purple">technical precision</span>, turning wireframes into polished, pixel-perfect products. Whether it's a sleek landing page, a complex dashboard, or a quirky portfolio (like this one!), I design with purpose.</p>
+            <p class="out-line blank"></p>
+            <p class="out-line"><span class="key-green">## Skills</span></p>
+            <div class="skills-grid">
+              <div class="skill-tag">Figma</div>
+              <div class="skill-tag">HTML & CSS</div>
+              <div class="skill-tag">JavaScript</div>
+              <div class="skill-tag">UI/UX Design</div>
+              <div class="skill-tag">Responsive Design</div>
+              <div class="skill-tag">Framer</div>
+              <div class="skill-tag">Adobe XD</div>
+              <div class="skill-tag">Prototyping</div>
+              <div class="skill-tag">Design Systems</div>
+              <div class="skill-tag">Webflow</div>
+            </div>
+            <p class="out-line blank"></p>
+            <p class="out-line"><span class="key-green">## Values</span></p>
+            <div class="values-list">
+              <p class="out-line"><span class="arrow">→</span> <span class="hl-cyan">Pixel-perfect</span> attention to detail</p>
+              <p class="out-line"><span class="arrow">→</span> <span class="hl-cyan">Human-first</span> design philosophy</p>
+              <p class="out-line"><span class="arrow">→</span> <span class="hl-cyan">Clean code</span> meets beautiful aesthetics</p>
+              <p class="out-line"><span class="arrow">→</span> Continuous <span class="hl-cyan">growth & learning</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects" class="section projects-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="prompt-line"><span class="prompt-user">diyanath@portfolio</span><span class="prompt-sep">:</span><span class="prompt-path">~/projects</span><span class="prompt-dollar">$</span> <span class="cmd-text">ls -la --featured</span></span>
+      </div>
+
+      <!-- Featured Project -->
+      <div class="featured-project">
+        <div class="fp-header">
+          <span class="fp-badge">★ FEATURED</span>
+          <span class="fp-tags">
+            <span class="ptag">UI Design</span>
+            <span class="ptag">Branding</span>
+            <span class="ptag">Web</span>
+          </span>
+        </div>
+        <h2 class="fp-title">NexaFlow Design System</h2>
+        <p class="fp-desc">A comprehensive, accessible design system built for scale — featuring 200+ components, dark/light tokens, and full Figma + code parity. Used by 3 startups to ship products 40% faster.</p>
+        <div class="fp-actions">
+          <a href="#" class="btn btn-primary" target="_blank" rel="noopener">./live-demo</a>
+          <a href="#" class="btn btn-ghost" target="_blank" rel="noopener">./source-code</a>
+        </div>
+        <div class="fp-stats">
+          <div class="fp-stat"><span class="fs-label">COMPONENTS</span><span class="fs-val">200+</span></div>
+          <div class="fp-stat"><span class="fs-label">TEAMS USING</span><span class="fs-val">3</span></div>
+          <div class="fp-stat"><span class="fs-label">SPEED BOOST</span><span class="fs-val">40%</span></div>
+          <div class="fp-stat"><span class="fs-label">RATING</span><span class="fs-val status-green">★ 4.9</span></div>
+        </div>
+      </div>
+
+      <!-- Project Grid -->
+      <div class="projects-grid">
+
+        <div class="project-card">
+          <div class="pc-top">
+            <span class="pc-num">01</span>
+            <span class="pc-tags"><span class="ptag">SaaS</span><span class="ptag">Dashboard</span></span>
+          </div>
+          <h3 class="pc-title">PulseMetrics Dashboard</h3>
+          <p class="pc-desc">Analytics dashboard UI designed for real-time data visualization with an intuitive dark-mode experience.</p>
+          <div class="pc-stats">
+            <span>SCREENS: <span class="hl-cyan">38</span></span>
+            <span>USERS: <span class="hl-cyan">1.2K</span></span>
+          </div>
+          <div class="pc-links">
+            <a href="#" class="link-btn">Live Demo ↗</a>
+            <a href="#" class="link-btn">Code ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="pc-top">
+            <span class="pc-num">02</span>
+            <span class="pc-tags"><span class="ptag">E-Commerce</span><span class="ptag">Mobile</span></span>
+          </div>
+          <h3 class="pc-title">ShopLane Mobile App</h3>
+          <p class="pc-desc">Mobile-first e-commerce UI with fluid micro-animations, intuitive cart flows, and conversion-optimized checkout.</p>
+          <div class="pc-stats">
+            <span>SCREENS: <span class="hl-cyan">52</span></span>
+            <span>CVR: <span class="hl-cyan">+28%</span></span>
+          </div>
+          <div class="pc-links">
+            <a href="#" class="link-btn">Live Demo ↗</a>
+            <a href="#" class="link-btn">Code ↗</a>
+          </div>
+        </div>
+
+        <div class="project-card">
+          <div class="pc-top">
+            <span class="pc-num">03</span>
+            <span class="pc-tags"><span class="ptag">Portfolio</span><span class="ptag">Animation</span></span>
+          </div>
+          <h3 class="pc-title">ArtifexStudio Portfolio</h3>
+          <p class="pc-desc">Minimalist portfolio for a creative studio with GSAP scroll animations and WebGL shader backgrounds.</p>
+          <div class="pc-stats">
+            <span>LOAD: <span class="hl-cyan">&lt;1s</span></span>
+            <span>SCORE: <span class="hl-cyan">100</span></span>
+          </div>
+          <div class="pc-links">
+            <a href="#" class="link-btn">Live Demo ↗</a>
+            <a href="#" class="link-btn">Code ↗</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== EXPERIENCE ===== -->
+  <section id="experience" class="section experience-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="prompt-line"><span class="prompt-user">diyanath@portfolio</span><span class="prompt-sep">:</span><span class="prompt-path">~/experience</span><span class="prompt-dollar">$</span> <span class="cmd-text">cat resume.log</span></span>
+      </div>
+
+      <div class="terminal-window">
+        <div class="terminal-bar">
+          <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+          <span class="terminal-title">~/experience/resume.log</span>
+        </div>
+        <div class="terminal-body timeline">
+
+          <div class="timeline-item">
+            <div class="tl-meta">
+              <span class="tl-date">2024 — Present</span>
+              <span class="tl-badge current">CURRENT</span>
+            </div>
+            <h3 class="tl-role">Senior UI/UX Designer</h3>
+            <p class="tl-company"><span class="hl-cyan">PixelCraft Studio</span> · Full-time · Remote</p>
+            <ul class="tl-bullets">
+              <li>Led end-to-end design for 5 SaaS products, improving UX scores by avg. 35%</li>
+              <li>Designed and maintained the company's internal design system (NexaFlow)</li>
+              <li>Mentored 2 junior designers and instituted weekly design critique sessions</li>
+            </ul>
+          </div>
+
+          <div class="tl-connector"></div>
+
+          <div class="timeline-item">
+            <div class="tl-meta">
+              <span class="tl-date">2022 — 2024</span>
+            </div>
+            <h3 class="tl-role">UI Designer & Front-End Developer</h3>
+            <p class="tl-company"><span class="hl-cyan">Nexora Digital</span> · Full-time · Hybrid</p>
+            <ul class="tl-bullets">
+              <li>Translated Figma wireframes to pixel-perfect HTML/CSS/JS implementations</li>
+              <li>Built responsive marketing sites increasing client organic traffic by 50%</li>
+              <li>Collaborated with dev team in an agile environment across 12+ projects</li>
+            </ul>
+          </div>
+
+          <div class="tl-connector"></div>
+
+          <div class="timeline-item">
+            <div class="tl-meta">
+              <span class="tl-date">2020 — 2022</span>
+            </div>
+            <h3 class="tl-role">Freelance Web Designer</h3>
+            <p class="tl-company"><span class="hl-cyan">Self-employed</span> · Remote</p>
+            <ul class="tl-bullets">
+              <li>Designed logos, landing pages, and brand identities for 30+ clients globally</li>
+              <li>Launched personal design blog reaching 5K+ monthly readers</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== BLOG ===== -->
+  <section id="blog" class="section blog-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="prompt-line"><span class="prompt-user">diyanath@portfolio</span><span class="prompt-sep">:</span><span class="prompt-path">~/blog</span><span class="prompt-dollar">$</span> <span class="cmd-text">ls --articles --sort=recent</span></span>
+      </div>
+
+      <div class="blog-grid">
+
+        <article class="blog-card">
+          <div class="bc-meta">
+            <span class="bc-cat cat-design">Design</span>
+            <span class="bc-read">8 min read</span>
+            <span class="bc-date">Jan 2026</span>
+          </div>
+          <h3 class="bc-title">The Art of White Space: Why Less Actually Is More</h3>
+          <p class="bc-summary">Negative space isn't empty—it's a powerful design tool. Learn how strategic white space guides the eye, improves readability, and makes your designs breathe.</p>
+          <a href="#" class="bc-link">./read-article <span class="arrow-right">→</span></a>
+        </article>
+
+        <article class="blog-card">
+          <div class="bc-meta">
+            <span class="bc-cat cat-tutorial">Tutorial</span>
+            <span class="bc-read">12 min read</span>
+            <span class="bc-date">Dec 2025</span>
+          </div>
+          <h3 class="bc-title">Building a Design System from Scratch in Figma</h3>
+          <p class="bc-summary">A step-by-step guide to creating scalable, team-friendly design systems using Figma's variables, auto-layout, and component architecture.</p>
+          <a href="#" class="bc-link">./read-article <span class="arrow-right">→</span></a>
+        </article>
+
+        <article class="blog-card">
+          <div class="bc-meta">
+            <span class="bc-cat cat-analysis">Analysis</span>
+            <span class="bc-read">6 min read</span>
+            <span class="bc-date">Nov 2025</span>
+          </div>
+          <h3 class="bc-title">Dark Mode Done Right: A Designer's Checklist</h3>
+          <p class="bc-summary">Dark mode is more than inverting colors. This analysis covers semantic color tokens, contrast ratios, elevation, and common pitfalls to avoid.</p>
+          <a href="#" class="bc-link">./read-article <span class="arrow-right">→</span></a>
+        </article>
+
+        <article class="blog-card">
+          <div class="bc-meta">
+            <span class="bc-cat cat-tutorial">Tutorial</span>
+            <span class="bc-read">10 min read</span>
+            <span class="bc-date">Oct 2025</span>
+          </div>
+          <h3 class="bc-title">Micro-Animations That Delight Without Distracting</h3>
+          <p class="bc-summary">The line between delightful and annoying is razor-thin. Discover principles and practical CSS/Framer motion patterns for animations that add value.</p>
+          <a href="#" class="bc-link">./read-article <span class="arrow-right">→</span></a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="section contact-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="prompt-line"><span class="prompt-user">diyanath@portfolio</span><span class="prompt-sep">:</span><span class="prompt-path">~/contact</span><span class="prompt-dollar">$</span> <span class="cmd-text">ping diyanath.k --connect</span></span>
+      </div>
+
+      <div class="contact-grid">
+        <div class="contact-info terminal-window">
+          <div class="terminal-bar">
+            <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+            <span class="terminal-title">~/contact/info.json</span>
+          </div>
+          <div class="terminal-body">
+            <pre class="contact-json">{
+  <span class="key-green">"name"</span>: <span class="hl-yellow">"Diyanath K"</span>,
+  <span class="key-green">"role"</span>: <span class="hl-yellow">"Web Designer"</span>,
+  <span class="key-green">"email"</span>: <span class="hl-cyan">"hello@diyanath.dev"</span>,
+  <span class="key-green">"location"</span>: <span class="hl-yellow">"India / Remote"</span>,
+  <span class="key-green">"availability"</span>: <span class="status-green">"Open to work"</span>,
+  <span class="key-green">"socials"</span>: {
+    <span class="key-green">"github"</span>: <span class="hl-cyan">"github.com/diyanathk"</span>,
+    <span class="key-green">"linkedin"</span>: <span class="hl-cyan">"linkedin.com/in/diyanathk"</span>,
+    <span class="key-green">"dribbble"</span>: <span class="hl-cyan">"dribbble.com/diyanathk"</span>
+  }
+}</pre>
+          </div>
+        </div>
+
+        <div class="contact-form terminal-window">
+          <div class="terminal-bar">
+            <span class="dot dot-red"></span><span class="dot dot-yellow"></span><span class="dot dot-green"></span>
+            <span class="terminal-title">~/contact/send-message.sh</span>
+          </div>
+          <div class="terminal-body">
+            <form id="contactForm" class="cli-form" novalidate>
+              <div class="form-field">
+                <label class="form-label"><span class="prompt-dollar">$</span> your-name</label>
+                <input type="text" id="fname" name="name" class="cli-input" placeholder="Enter your name..." required autocomplete="name" />
+              </div>
+              <div class="form-field">
+                <label class="form-label"><span class="prompt-dollar">$</span> your-email</label>
+                <input type="email" id="femail" name="email" class="cli-input" placeholder="you@example.com" required autocomplete="email" />
+              </div>
+              <div class="form-field">
+                <label class="form-label"><span class="prompt-dollar">$</span> message</label>
+                <textarea id="fmessage" name="message" class="cli-input cli-textarea" placeholder="Type your message here..." rows="5" required></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary" id="sendBtn">./send-message</button>
+              <p class="form-status" id="formStatus"></p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-prompt">
+        <span class="prompt-user">diyanath@portfolio</span><span class="prompt-sep">:</span><span class="prompt-path">~</span><span class="prompt-dollar">$</span>
+        <span class="footer-cmd">echo "Thanks for visiting!"</span>
+      </div>
+      <p class="footer-output">"Thanks for visiting!"</p>
+      <div class="footer-meta">
+        <span class="footer-copy">© DIYANATH K | 2026</span>
+        <span class="footer-sep">·</span>
+        <span class="footer-version">v2.6.0-stable</span>
+        <span class="footer-sep">·</span>
+        <span class="footer-built">Built with ♥ &amp; CSS</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
